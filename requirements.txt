@@ -1,0 +1,4 @@
+potracer
+fonttools
+Pillow
+numpy
